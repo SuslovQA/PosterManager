@@ -6,7 +6,7 @@ public class PosterManager {
         limit = 10;
     }
 
-    public PosterManager (int limit) {
+    public PosterManager(int limit) {
         this.limit = limit;
     }
 
